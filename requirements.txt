@@ -1,0 +1,9 @@
+pyTelegramBotAPI
+python-dotenv
+requests
+openai>=1.59.0
+faiss-cpu==1.7.4
+PyPDF2
+beautifulsoup4
+tqdm
+numpy
